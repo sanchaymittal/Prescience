@@ -67,7 +67,7 @@ module.exports = {
       provider: () =>
         new HDWalletProvider(
           mnemonic,
-          `https://ropsten.infura.io/v3/0bd3920316e94e9ca331d62dbe7b0eb6`
+          `https://ropsten.infura.io/v3/${process.env.INFURA_PROJECT_ID}`
         ),
       network_id: 3, // Ropsten's id
       gas: 6500000, // Ropsten has a lower block limit than mainnet
